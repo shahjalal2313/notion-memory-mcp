@@ -1,0 +1,11 @@
+{
+  "buildSystem": "python",
+  "install": "pip install -r requirements.txt",
+  "env": {
+    "NOTION_API_TOKEN": "your Notion internal integration token",
+    "NOTION_MEMORY_PARENT_ID": "optional default parent page ID for new pages"
+  },
+  "command": "python3",
+  "args": ["server.py"],
+  "transport": "stdio"
+}
